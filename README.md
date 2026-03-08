@@ -42,11 +42,17 @@ AI 数学视频讲解生成工作流 - 从数学题目到视频讲解的完整�
 
 ## 使用方法
 
+### 安装skill
+
+```bash
+npx skills add https://github.com/dbfu/math-video-generator
+```
+
 ### 调用 Skill
 
 在 Claude Code 中使用以下命令调用此 Skill：
 
-```
+```bash
 /math-video-generator
 ```
 
@@ -61,7 +67,7 @@ AI 数学视频讲解生成工作流 - 从数学题目到视频讲解的完整�
 
 ## 项目结构
 
-```
+```bash
 math-video-generator/
 ├── SKILL.md                    # Skill 定义文件
 ├── README.md                   # 项目说明
